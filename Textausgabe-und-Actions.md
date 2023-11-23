@@ -1,4 +1,4 @@
-![](https://imgur.com/a/uY22LMI)
+https://imgur.com/a/uY22LMI
 
 Textausgabe:
 
@@ -9,4 +9,4 @@ Gelb: Gegenstände
 
 Wenn man über diese Textblöcke Hovered kommt ein Pull Down Menü mit möglichen Aktionen. Nach Auswahl einer Aktion wird diese getriggert und das Spiel reagiert, es erscheint neuer Text mit den Folgen und weiteren interargierbaren Textblöcken.
 
-![](https://imgur.com/a/c5pAUUs)
+https://imgur.com/a/c5pAUUs
