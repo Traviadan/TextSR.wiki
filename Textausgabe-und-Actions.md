@@ -8,9 +8,8 @@ Blau: Szenenort
 
 Rot: Personen
 
-Gelb: Gegenstände
+Gelb: Gegenstände (nehmbar?)
 
-Auch Gelb?: Feste Geräte/Gegenstände (z.B. Computerterminal)
 
 Wenn man über diese Textblöcke Hovered kommt ein Pull Down Menü mit möglichen Aktionen. Nach Auswahl einer Aktion wird diese getriggert und das Spiel reagiert, es erscheint neuer Text mit den Folgen und weiteren interargierbaren Textblöcken.
 
