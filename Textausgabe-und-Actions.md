@@ -18,6 +18,6 @@ https://imgur.com/a/c5pAUUs
 Aktionen:
 
 * Alle
-> 1. Untersuchen (Gleicher Szenenort wie zu untersuchendes, besser als Untersuchen von einem anderen benachbartem Szenenort aus?)
-> > * Aufteilen in Untersuchen 1 und Untersuchen 2 im Hintergrund. Detailgrad wird größer wenn man am Szenenort ist.
-> 2. Gehe zu (Bei allen Sachen möglich, gegangen wird aber immer nur zu Szenenorten, also wenn zu einer Person gegangen wird, geht man zum Szenenort wo die Person ist)
+1. Untersuchen (Gleicher Szenenort wie zu untersuchendes, besser als Untersuchen von einem anderen benachbartem Szenenort aus?)
+* Aufteilen in Untersuchen 1 und Untersuchen 2 im Hintergrund. Detailgrad wird größer wenn man am Szenenort ist.
+2. Gehe zu (Bei allen Sachen möglich, gegangen wird aber immer nur zu Szenenorten, also wenn zu einer Person gegangen wird, geht man zum Szenenort wo die Person ist)
