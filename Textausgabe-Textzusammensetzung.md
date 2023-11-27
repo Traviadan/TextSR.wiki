@@ -2,7 +2,6 @@ Wir brauchen vorgefertigte Sätze für beschreibungen mit Variationsmöglichkeit
 
 Scene
 Description: "Eine Alte Eckkneipe in Harburg"
-
 Beispiele: "Du betrittst " + Description
 oder "Du kommst bei " + Description + " an"
 usw
@@ -11,9 +10,7 @@ usw
 SceneLocation
 Description: "Eingangsbereich der Kneipe"
 Hat weitere SceneLocations, Items und NPCs
-
 Beispiele: "Du kommst bei(M)!!!! " + Description + " an"
-
 usw
 
 
@@ -28,6 +25,5 @@ usw
 Item
 Name: "Ares Predator"
 Description: "Eine Pistole"
-
 Beispiele: "Du siehst " + Description/Name
 "Du kannst " + Description/Name + " erkennen"
